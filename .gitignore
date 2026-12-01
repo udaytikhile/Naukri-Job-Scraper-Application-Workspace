@@ -1,0 +1,39 @@
+# Python / Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Testing & Linters
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local Runtime Data & Generated Exports
+*.db
+*.sqlite
+*.sqlite3
+data/
+cache/
+output_*/
+presets.json
+blocked_companies.json
+
+# Secrets & Local Config
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

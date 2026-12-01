@@ -1,0 +1,24 @@
+[project]
+name = "naukri-job-scraper"
+version = "1.0.0"
+description = "Interactive Streamlit workspace and Python engine for scraping Naukri job listings, scoring resume skill fit, detecting new roles, and tracking applications."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+exclude = [".venv", "data", "cache", "output_*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "engine", "matcher", "scraper", "storage"]

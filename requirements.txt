@@ -1,0 +1,7 @@
+beautifulsoup4
+pandas
+selenium
+openpyxl
+streamlit
+pypdf
+pytest
